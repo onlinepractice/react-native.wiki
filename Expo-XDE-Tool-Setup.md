@@ -7,6 +7,11 @@ Yes, for the command line option, refer this: https://docs.expo.io/versions/late
 
 ## Installation Info
 There are two tools that you need to develop apps with Expo - a desktop development tool and a mobile client to open your app. ref: https://docs.expo.io/versions/latest/introduction/installation.html
+### Expo XE Tool (common for android and iOS app) on machine
+refer this page: https://expo.io/tools (you can install on any os)
+
+### Expo XE client on android and iOS mobile phone
+Install the Expo client app on your iOS or Android phone and connect to the same wireless network as your computer. Using the Expo app, scan the QR code from your terminal to open your project.
 
 ## node module installation for expo and firebase 
 npm install --save expo 

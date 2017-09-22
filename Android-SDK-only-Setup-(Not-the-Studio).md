@@ -9,6 +9,12 @@ go to /usr/local
 create folder called android, give permission 755
 go insider the folder, copy the downloaded zip file and expand it. rename it to sdk
 
+Next step is to install platform-tools
+https://developer.android.com/studio/command-line/sdkmanager.html
+go to /usr/local/Android/sdk/tools/bin
+run this command
+./sdkmanager "platform-tools" "platforms;android-26"
+
 The reason I had to install separately so that the entire team can reuse the configuration. These are the places to configure the sdk tool:
 1. Android Studio
 go to tools-> android->SDK manager-> Android SDK Location and Edit the value and point it to /usr/local/android/sdk

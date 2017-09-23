@@ -1,1 +1,14 @@
-https://www.npmjs.com/package/react-native-android-keystore
+React Native Android Keystore
+Prepare a React Native app for release on Android
+
+Generates a release keystore, updates your local gradle configuration and finally updates the app's gradle config.
+
+This package assumes that you created your react-native project using react-native init.
+
+Installation
+npm install react-native-android-keystore -g
+Usage
+react-native-android-keystore
+Private 
+
+Ref: https://www.npmjs.com/package/react-native-android-keystore
